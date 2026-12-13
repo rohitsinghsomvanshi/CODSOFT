@@ -11,33 +11,33 @@ contains the projects I completed during my 4-week virtual internship at
 During this internship, I worked on three data science projects
 involving data analysis, exploratory data analysis, and machine
 learning.
-Projects
-1. Titanic Survival Prediction
+# Projects:
+  ## Titanic Survival Prediction
 A data science project based on the Titanic dataset, focused on
 analyzing passenger information and predicting survival.
 
 Project link: View Titanic Survival
-Project
-2. Movie Rating Analysis
+
+## Movie Rating Analysis
 An analysis project exploring movie ratings and related patterns in the
 dataset.
 
 Project link: View Movie Rating Analysis
-Project
-3. Credit Card Fraud Detection
+
+## Credit Card Fraud Detection
 A machine learning project focused on identifying potentially fraudulent
 credit card transactions.
 
 Project link: View Credit Card Fraud Detection
-Project
-Skills & Tools
+
+## Skills & Tools
 - Python
 - Data Analysis
 - Exploratory Data Analysis (EDA)
 - Data Visualization
 - Machine Learning
 - Dataset preprocessing and analysis
-Internship Certificate
+## Internship Certificate
 I successfully completed the 4-week CODSOFT Data Science Virtual
 Internship from 15 June 2026 to 15 July 2026.
 
