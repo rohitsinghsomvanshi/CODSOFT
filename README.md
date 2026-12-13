@@ -27,8 +27,7 @@ learning.
 A data science project based on the Titanic dataset, focused on
 analyzing passenger information and predicting survival.
 
-Project link: View Titanic Survival
-
+**Project link** :(https://www.linkedin.com/in/rohitsinghsomvanshi/)
 ## Movie Rating Analysis
 An analysis project exploring movie ratings and related patterns in the
 dataset.
