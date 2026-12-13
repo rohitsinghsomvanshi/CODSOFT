@@ -1,6 +1,6 @@
 # <h1 align ="center"> 🔥🔥 CODSOFT 🔥🔥 </h1>
  <p align="center"> 
-  <a  href="https://github.com/rohitsinghsomvanshi/CODSOFT/blob/main/Titanic_Proj/tytanic.ipynb" target="blank" align="center"> Click Me </a>
+  <a  href="https://github.com/rohitsinghsomvanshi/CODSOFT/blob/main/Titanic_Proj/tytanic.ipynb" target="blank" align="center"> Click On this to Get Code</a>
   </p>
   
 #  🚢 Titanic Survival Prediction Dashboard 
