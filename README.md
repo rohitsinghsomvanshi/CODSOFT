@@ -1,7 +1,7 @@
 ## Data Science Internship -- CODSOFT
 Welcome to my Data Science Internship Portfolio. This repository
 contains the projects I completed during my 4-week virtual internship at
-# CODSOFT.
+## CODSOFT.
 ## About the Internship
 - Internship: Data Science Virtual Internship
 - Organization: CODSOFT
