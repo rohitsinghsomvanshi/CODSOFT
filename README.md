@@ -27,18 +27,18 @@ learning.
 A data science project based on the Titanic dataset, focused on
 analyzing passenger information and predicting survival.
 
-**Project link** :(https://github.com/rohitsinghsomvanshi/CODSOFT/tree/main/Titanic_Proj)
+**Project link** :[Click ON](https://github.com/rohitsinghsomvanshi/CODSOFT/tree/main/Titanic_Proj)
 ## Movie Rating Analysis
 An analysis project exploring movie ratings and related patterns in the
 dataset.
 
-Project link: View Movie Rating Analysis
+Project link: [Click ON](https://github.com/rohitsinghsomvanshi/CODSOFT/tree/main/Movie_Rating_Proj)
 
 ## Credit Card Fraud Detection
 A machine learning project focused on identifying potentially fraudulent
 credit card transactions.
 
-Project link: View Credit Card Fraud Detection
+Project link:[Click ON](https://github.com/rohitsinghsomvanshi/CODSOFT/tree/main/CreditCard_Proj)
 
 ## Skills & Tools
 - Python
