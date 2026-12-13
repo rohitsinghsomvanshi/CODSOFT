@@ -1,6 +1,6 @@
 <h1 align = "center">🔥🔥CODSOFT🔥🔥</h1>
 <p align="center">
-  <a  href="https://github.com/rohitsinghsomvanshi/CODSOFT/blob/main/Movie_Rating_Proj/mov_rating.ipynb" align="center"> Click Me </a>
+  <a  href="https://github.com/rohitsinghsomvanshi/CODSOFT/blob/main/Movie_Rating_Proj/mov_rating.ipynb" align="center"> Click On this to get Code </a>
   </p>
 
 
