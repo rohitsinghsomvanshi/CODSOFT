@@ -1,8 +1,8 @@
-Data Science Internship -- CODSOFT
+## Data Science Internship -- CODSOFT
 Welcome to my Data Science Internship Portfolio. This repository
 contains the projects I completed during my 4-week virtual internship at
-CODSOFT.
-About the Internship
+# CODSOFT.
+## About the Internship
 - Internship: Data Science Virtual Internship
 - Organization: CODSOFT
 - Duration: 15 June 2026 -- 15 July 2026
