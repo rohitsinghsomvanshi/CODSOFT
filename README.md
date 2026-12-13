@@ -10,6 +10,7 @@ contains the projects I completed during my 4-week virtual internship at
 <b>Role:</b> Data Science Intern <br>
 <b>Organization:</b> CodSoft
 </p>
+
 ## About the Internship
 - Internship: Data Science Virtual Internship
 - Organization: CODSOFT
