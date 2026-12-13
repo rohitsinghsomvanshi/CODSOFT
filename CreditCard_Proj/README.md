@@ -1,7 +1,7 @@
 <H1 align="center"> 🔥🔥CODSOFT 🔥🔥 </H1>
 
 <p align="center">
-  <a  href="https://github.com/rohitsinghsomvanshi/CODSOFT/blob/main/CreditCard_Proj/Credit_fraud.ipynb" align="center"> Click Me </a>
+  <a  href="https://github.com/rohitsinghsomvanshi/CODSOFT/blob/main/CreditCard_Proj/Credit_fraud.ipynb" align="center"> Click on this to get Code </a>
   </p>
 
 # 💳 Credit Card Fraud Detection Dashboard
